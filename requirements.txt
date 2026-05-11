@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+bcrypt
+pydantic
+pydantic[email]
+pyjwt[crypto]
+python-multipart
+pdfplumber
+langchain-text-splitters
+sentence-transformers
+chromadb
+
